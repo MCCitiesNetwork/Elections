@@ -4,7 +4,6 @@ import com.djrapitops.plan.query.CommonQueries;
 import com.djrapitops.plan.query.QueryService;
 import net.democracycraft.elections.Elections;
 import net.democracycraft.elections.internal.util.config.ConfigPaths;
-import org.bukkit.Bukkit;
 import org.bukkit.Statistic;
 import org.bukkit.entity.Player;
 import org.jspecify.annotations.NonNull;
@@ -111,7 +110,7 @@ public final class PlayerPlaytimeUtil {
                 // Plan is unavailable or query failed; will fallback to Bukkit's
             }
 
-            // Fallback to Bukkit ONLY if Plan is completely unavailable
+            // Fallback to Bukkit only if Plan is completely unavailable
             return getBukkitPlaytimeMillis(player);
         });
     }
