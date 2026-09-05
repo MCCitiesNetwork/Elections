@@ -27,7 +27,7 @@ dependencies {
 tasks {
     runServer {
 
-        minecraftVersion("26.1.1")
+        minecraftVersion("1.21.8")
     }
     shadowJar {
         configurations = listOf(project.configurations.runtimeClasspath.get())
