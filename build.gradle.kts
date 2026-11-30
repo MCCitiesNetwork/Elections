@@ -1,6 +1,6 @@
 plugins {
     java
-    id("com.gradleup.shadow") version "9.3.1"
+    id("com.gradleup.shadow") version "9.3.2"
     id("xyz.jpenilla.run-paper") version "3.0.2"
 }
 
@@ -18,8 +18,8 @@ repositories {
 dependencies {
     val democracyLibVersion = "e5ddf4ac24"
     val democracyLib = "com.github.MCCitiesNetwork:DemocracyLib:$democracyLibVersion"
-    compileOnly("io.papermc.paper:paper-api:1.21.8-R0.1-SNAPSHOT")
-    compileOnly("net.kyori:adventure-text-minimessage:4.17.0")
+    compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
+    compileOnly("net.kyori:adventure-text-minimessage:4.26.1")
     compileOnly("com.github.plan-player-analytics:Plan:5.6.2965")
     implementation(democracyLib)
 }
